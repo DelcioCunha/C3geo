@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato — Solicitar Orçamento | C3-Geo</title>
+<meta name="description" content="Fale com a C3-Geo: solicite um orçamento, contacte via WhatsApp Business ou consulte os nossos estudos de caso.">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="C3-GEO — página inicial">
+      <img src="assets/img/logo-color.png" alt="C3-GEO — Captura, Classificação, Conversão">
+    </a>
+    <nav class="nav-main">
+      <ul class="nav-links-desktop">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="estudos-caso.html">Estudos de Caso</a></li>
+        <li><a href="contacto.html" class="active">Contato</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contacto.html" class="btn btn-primary">Pedir Orçamento</a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="nav-backdrop"></div>
+<nav class="nav-drawer" aria-label="Menu mobile">
+  <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="estudos-caso.html">Estudos de Caso</a></li>
+        <li><a href="contacto.html" class="active">Contato</a></li>
+        <li><a href="contacto.html" class="btn btn-primary">Pedir Orçamento</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="contour-field">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g fill="none" stroke="#96650E" stroke-width="1" opacity="0.5"><circle cx="-40" cy="880" r="220"/><circle cx="-40" cy="880" r="360"/><circle cx="-40" cy="880" r="500"/></g>
+        <g fill="none" stroke="#A6D6FE" stroke-width="1" opacity="0.3"><circle cx="-40" cy="880" r="640"/><circle cx="-40" cy="880" r="780"/></g>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contato</div>
+      <span class="eyebrow on-dark">Contato</span>
+      <h1 class="h-xl">Vamos Falar Sobre<br>o Seu Projeto</h1>
+      <p class="lede">Entre em contacto e descubra como o Método C³-Geo pode transformar os seus dados em decisão.</p>
+
+      <div class="action-cards">
+        <a href="#form" class="action-card">
+          <h3>Solicitar Orçamento</h3>
+          <p>Proposta personalizada para o seu projeto.</p>
+          <span>Preencher formulário →</span>
+        </a>
+        <a href="https://wa.me/244900000000" target="_blank" rel="noopener" class="action-card">
+          <h3>WhatsApp Business</h3>
+          <p>Conversa técnica rápida e direta.</p>
+          <span>Abrir WhatsApp →</span>
+        </a>
+        <a href="estudos-caso.html" class="action-card">
+          <h3>Ver Estudos de Caso</h3>
+          <p>Resultados reais aplicando o Método C³-Geo.</p>
+          <span>Ver estudos →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Formulário + Info ============ -->
+  <section id="form">
+    <div class="container contact-grid">
+
+      <div class="reveal">
+        <span class="eyebrow">Formulário</span>
+        <h2 class="h-md" style="margin-bottom:8px;">Solicite o seu Orçamento</h2>
+        <p class="lede" style="margin-bottom:32px;">Descreva o seu projeto e a nossa equipa entra em contacto em até 2 dias úteis.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" required>
+            </div>
+            <div class="field">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="field">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone">
+            </div>
+          </div>
+          <div class="field">
+            <label for="setor">Área de Interesse</label>
+            <select id="setor" name="setor">
+              <option value="">Selecione uma área</option>
+              <option>Fotogrametria com Drones</option>
+              <option>Classificação de Nuvem de Pontos</option>
+              <option>Estrada e Terraplanagem</option>
+              <option>Mineração</option>
+              <option>SIG e Análise Espacial</option>
+              <option>Formação Técnica</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte-nos sobre o seu projeto, localização e prazo pretendido." required></textarea>
+          </div>
+          <p class="form-note">Ao enviar, concorda em ser contactado pela equipa C3-Geo acerca do seu pedido.</p>
+          <button type="submit" class="btn btn-primary btn-arrow">Enviar Pedido</button>
+          <div class="form-success" role="status">Pedido enviado com sucesso. A nossa equipa entrará em contacto brevemente.</div>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="info-block">
+          <h3>E-mail</h3>
+          <p><a href="mailto:c3-geo@gmail.com">c3-geo@gmail.com</a></p>
+        </div>
+        <div class="info-block">
+          <h3>WhatsApp Business</h3>
+          <p><a href="https://wa.me/244900000000" target="_blank" rel="noopener">+244 900 000 000</a></p>
+        </div>
+        <div class="info-block">
+          <h3>Website</h3>
+          <p><a href="https://www.c3-geo.com" target="_blank" rel="noopener">www.c3-geo.com</a></p>
+        </div>
+        <div class="info-block">
+          <h3>Localização</h3>
+          <p style="color:var(--slate); font-size:1rem;">Luanda, Angola <span style="font-family:var(--f-mono); font-size:.72rem; color:var(--slate-light); text-transform:uppercase;">(opcional)</span></p>
+        </div>
+
+        <div class="mini-map">
+          <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="250" fill="#F3E9EA"/>
+            <g stroke="#E4D2D4" stroke-width="1">
+              <path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400"/>
+              <path d="M50 0v250M110 0v250M170 0v250M230 0v250M290 0v250M350 0v250"/>
+            </g>
+            <path d="M0 170 60 150 120 175 190 140 260 165 330 130 400 150" fill="none" stroke="#96650E" stroke-width="1.6" opacity=".7"/>
+            <circle cx="200" cy="120" r="7" fill="#00304F"/>
+            <path d="M200 120 200 90" stroke="#00304F" stroke-width="2"/>
+            <circle cx="200" cy="90" r="4" fill="#96650E"/>
+            <text x="215" y="94" font-family="IBM Plex Mono, monospace" font-size="10" fill="#00304F">LUANDA · AO</text>
+          </svg>
+        </div>
+        <p class="form-note" style="margin-top:14px;">N 8°50'19.0" S &nbsp; E 13°14'02.0" E</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="contour-field">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g fill="none" stroke="#96650E" stroke-width="1" opacity="0.4"><circle cx="-40" cy="880" r="300"/><circle cx="-40" cy="880" r="500"/></g>
+    </svg>
+  </div>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="assets/img/logo-white.png" alt="C3-GEO">
+      <p>Engenharia de dados geoespaciais aplicada à engenharia, mineração e meio ambiente. Método C³-Geo: Captura · Classificação · Conversão.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="estudos-caso.html">Estudos de Caso</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="servicos.html">Fotogrametria com Drones</a></li>
+        <li><a href="servicos.html">Classificação de Nuvem</a></li>
+        <li><a href="servicos.html">Estrada e Terraplanagem</a></li>
+        <li><a href="servicos.html">Mineração</a></li>
+        <li><a href="servicos.html">SIG · ArcGIS Pro</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="mailto:c3-geo@gmail.com">c3-geo@gmail.com</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank" rel="noopener">WhatsApp Business</a></li>
+        <li><a href="contacto.html">www.c3-geo.com</a></li>
+        <li><a href="contacto.html">Luanda, Angola</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year></span> C3-GEO — Captura · Classificação · Conversão</span>
+    <span>N 8°50'19" S / E 13°14'02" — Luanda, Angola</span>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
